@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "async": "^2.0.0",
-    "bcrypt": "^0.8.7",
+    "bcrypt": "^6.0.0",
     "bittorrent-tracker": "^8.0.0",
     "body-parser": "^1.12.4",
     "concurrently": "^3.1.0",
@@ -56,9 +56,9 @@
     "lodash": "^4.11.1",
     "magnet-uri": "^5.1.4",
     "mkdirp": "^0.5.1",
-    "mongoose": "^4.0.5",
+    "mongoose": "^9.13.6",
     "morgan": "^1.5.3",
-    "multer": "^1.1.0",
+    "multer": "^2.5.0",
     "openssl-wrapper": "^0.3.4",
     "parse-torrent": "^5.8.0",
     "password-generator": "^2.0.2",
@@ -68,7 +68,7 @@
     "scripty": "^1.5.0",
     "ursa": "^0.9.1",
     "winston": "^2.1.1",
-    "ws": "^1.1.1"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "chai": "^3.3.0",
@@ -76,7 +76,7 @@
     "mocha": "^3.0.1",
     "standard": "^8.0.0",
     "supertest": "^2.0.0",
-    "webtorrent": "^0.97.0"
+    "webtorrent": "^3.0.21"
   },
   "standard": {
     "ignore": [
